@@ -12,3 +12,6 @@ In this page we will talk about how to create a spring boot project with HL7.
     <artifactId>ipf-hl7-spring-boot-starter</artifactId>
     <version>3.6.3</version>
 </dependency>
+
+webLink
+https://oehf.github.io/ipf-docs/docs/ihe/fhirCustom/
